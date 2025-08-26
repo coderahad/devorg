@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Learning_Source__c</fullName>
+    <label>Learning Source</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Study_Subject__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Trailhead</fullName>
+                <default>false</default>
+                <label>Trailhead</label>
+            </value>
+            <value>
+                <fullName>Books</fullName>
+                <default>false</default>
+                <label>Books</label>
+            </value>
+            <value>
+                <fullName>Community Blogs</fullName>
+                <default>false</default>
+                <label>Community Blogs</label>
+            </value>
+            <value>
+                <fullName>Youtube</fullName>
+                <default>false</default>
+                <label>Youtube</label>
+            </value>
+            <value>
+                <fullName>Trailhead Live</fullName>
+                <default>false</default>
+                <label>Trailhead Live</label>
+            </value>
+            <value>
+                <fullName>News Paper</fullName>
+                <default>false</default>
+                <label>News Paper</label>
+            </value>
+            <value>
+                <fullName>Khan Academy</fullName>
+                <default>false</default>
+                <label>Khan Academy</label>
+            </value>
+            <value>
+                <fullName>Udemy</fullName>
+                <default>false</default>
+                <label>Udemy</label>
+            </value>
+            <value>
+                <fullName>Focus on Force</fullName>
+                <default>false</default>
+                <label>Focus on Force</label>
+            </value>
+            <value>
+                <fullName>Audio Content</fullName>
+                <default>false</default>
+                <label>Audio Content</label>
+            </value>
+            <value>
+                <fullName>Knowledge Sharing Session</fullName>
+                <default>false</default>
+                <label>Knowledge Sharing Session</label>
+            </value>
+            <value>
+                <fullName>Develeoper Guide</fullName>
+                <default>false</default>
+                <label>Develeoper Guide</label>
+            </value>
+            <value>
+                <fullName>Artificial_Intelligence</fullName>
+                <default>false</default>
+                <label>Artificial Intelligence</label>
+            </value>
+            <value>
+                <fullName>Org</fullName>
+                <default>false</default>
+                <label>Org</label>
+            </value>
+            <value>
+                <fullName>Github</fullName>
+                <default>false</default>
+                <label>Github</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <valueName>Trailhead</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <controllingFieldValue>Java Script</controllingFieldValue>
+            <controllingFieldValue>English Medium</controllingFieldValue>
+            <controllingFieldValue>Islam</controllingFieldValue>
+            <controllingFieldValue>English_Literature</controllingFieldValue>
+            <controllingFieldValue>Bangla Literature</controllingFieldValue>
+            <controllingFieldValue>General Knowledge</controllingFieldValue>
+            <controllingFieldValue>Basic Programming</controllingFieldValue>
+            <valueName>Books</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <controllingFieldValue>Islam</controllingFieldValue>
+            <valueName>Community Blogs</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <controllingFieldValue>English_Literature</controllingFieldValue>
+            <controllingFieldValue>Basic Programming</controllingFieldValue>
+            <valueName>Youtube</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <valueName>Trailhead Live</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <controllingFieldValue>Java Script</controllingFieldValue>
+            <controllingFieldValue>Basic Programming</controllingFieldValue>
+            <valueName>Udemy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <valueName>Focus on Force</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <valueName>Knowledge Sharing Session</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <valueName>Develeoper Guide</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Salesforce</controllingFieldValue>
+            <controllingFieldValue>General Knowledge</controllingFieldValue>
+            <controllingFieldValue>Basic Programming</controllingFieldValue>
+            <valueName>Artificial_Intelligence</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>English Medium</controllingFieldValue>
+            <controllingFieldValue>English_Literature</controllingFieldValue>
+            <valueName>Khan Academy</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>General Knowledge</controllingFieldValue>
+            <valueName>News Paper</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

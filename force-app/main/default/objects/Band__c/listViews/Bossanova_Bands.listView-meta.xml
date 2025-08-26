@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bossanova_Bands</fullName>
+    <columns>NAME</columns>
+    <columns>Genre__c</columns>
+    <columns>Number_of_Band_Members__c</columns>
+    <columns>Twitter_Handle__c</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>Genre__c</field>
+        <operation>equals</operation>
+        <value>Rock</value>
+    </filters>
+    <label>Rock Bands</label>
+</ListView>

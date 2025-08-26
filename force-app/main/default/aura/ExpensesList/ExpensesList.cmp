@@ -1,0 +1,13 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global" controller="ExpenseController">
+    <aura:attribute name="expenseslist" type="Expense__c[]" default="[]"></aura:attribute>
+    <aura:attribute name="columns" type="List" default="[]"></aura:attribute>
+    <aura:handler name="init" action="{!c.doInit}" value="{!this}"></aura:handler>
+
+    <lightning:messageChannel type="expensemsgChannel__c" aura:id="messageChannel" onMessage="{!c.recordHandler}" scope="APPLICATION"></lightning:messageChannel>
+    
+    <lightning:card title="Aura Expense List">
+        <lightning:datatable data="{!v.expenseslist}" columns="{!v.columns}" keyField="id" onrowaction="{!c.handleRowAction}">
+        </lightning:datatable>
+    </lightning:card>
+    
+</aura:component>

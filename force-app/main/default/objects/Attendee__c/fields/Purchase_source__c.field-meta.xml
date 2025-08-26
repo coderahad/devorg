@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purchase_source__c</fullName>
+    <description>Where the attendee bought the ticket</description>
+    <label>Purchase Source</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Box office</fullName>
+                <default>false</default>
+                <label>Box office</label>
+            </value>
+            <value>
+                <fullName>Official website</fullName>
+                <default>false</default>
+                <label>Official website</label>
+            </value>
+            <value>
+                <fullName>Third party vendor</fullName>
+                <default>false</default>
+                <label>Third party vendor</label>
+            </value>
+            <value>
+                <fullName>Facebook</fullName>
+                <default>false</default>
+                <label>Facebook</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

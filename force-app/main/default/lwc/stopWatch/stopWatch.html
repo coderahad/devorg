@@ -1,0 +1,93 @@
+<template>
+    <lightning-card title="Study Stopwatch" icon-name="utility:clock">
+        <div class="time-display">{formattedTime}</div>
+
+        <div class="button-row">
+            <lightning-button variant="brand" label="Start" onclick={startTimer} disabled={isRunning}></lightning-button>
+            <lightning-button variant="neutral" label="Pause" onclick={pauseTimer} disabled={isPausedDisabled}></lightning-button>
+            <lightning-button variant="brand-outline" label="Resume" onclick={resumeTimer} disabled={isRunning}></lightning-button>
+            <lightning-button variant="destructive" label="Reset" onclick={resetTimer}></lightning-button>
+            <lightning-button variant="success" label="Save" onclick={openForm}></lightning-button>
+        </div>
+
+        <template if:true={showForm}>
+            <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+
+                    <!-- Modal Header -->
+                    <header class="slds-modal__header slds-grid slds-grid_align-spread slds-p-around_medium slds-theme_shade">
+                        <h2 class="slds-text-heading_medium slds-text-title_bold">📚 New Study Log</h2>
+                        <lightning-button-icon 
+                            icon-name="utility:close" 
+                            alternative-text="Close" 
+                            class="slds-modal__close" 
+                            onclick={closeForm}>
+                        </lightning-button-icon>
+                    </header>
+
+                                    <!-- Modal Body -->
+                                <!-- Modal Body -->
+                <div class="slds-modal__content slds-p-around_large">
+
+                    <lightning-record-edit-form 
+                        object-api-name="Study_Log__c" 
+                        onsuccess={handleRecordSuccess} 
+                        onerror={handleRecordError}>
+
+                        <!-- Section Heading -->
+                        <p class="slds-text-body_regular slds-m-bottom_medium slds-text-color_weak">
+                            Please fill in the details for your study log entry.
+                        </p>
+
+                        <!-- Fields -->
+                        <div class="slds-grid slds-wrap slds-gutters">
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Date__c" value={todayDate}></lightning-input-field>
+                            </div>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Session_Duration_Minutes__c" value={sessionDurationMinutes}></lightning-input-field>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Daily_Work__c"></lightning-input-field>
+                            </div>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Study_Subject__c"></lightning-input-field>
+                            </div>
+
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Learning_Source__c"></lightning-input-field>
+                            </div>
+                            <div class="slds-col slds-size_1-of-2 slds-p-bottom_small">
+                                <lightning-input-field field-name="Salesforce_Topic__c"></lightning-input-field>
+                            </div>
+                        </div>
+
+                        <!-- Footer Buttons -->
+                        <div class="slds-modal__footer slds-grid slds-grid_align-end slds-p-top_medium">
+                            <lightning-button 
+                                variant="neutral" 
+                                label="Cancel" 
+                                onclick={closeModal} 
+                                class="slds-m-right_small">
+                            </lightning-button>
+                            <lightning-button 
+                                variant="brand" 
+                                type="submit" 
+                                label="Save">
+                            </lightning-button>
+                        </div>
+
+                    </lightning-record-edit-form>
+                </div>
+
+
+                </div>
+            </section>
+
+            <!-- Modal Backdrop -->
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+
+    </lightning-card>
+</template>

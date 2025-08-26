@@ -1,0 +1,15 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global" controller="ExpenseController">
+	<aura:attribute name="newExpense" type="Expense__c" default="{'sobjectType': 'Expense__c', 'Name': '', 'Amount__c': 0, 'Date__c': '', 'Description__c': ''}"></aura:attribute>
+	<aura:attribute name="expense" type="Expense__c" access="global"></aura:attribute>
+	<aura:attribute name="message" type="String" default="I am message"></aura:attribute>
+	<aura:registerEvent name="createExpense" type="c:ExpenseItemEvent"></aura:registerEvent>
+	<lightning:card >
+		<p> {!'Hello ' + v.message} </p>
+		<p> {!v.expense.Name} </p>
+		<lightning:input placeholder="type here" name="expensename" label="Expense Name" aura:id="expenseform" value="{!v.newExpense.Name}"></lightning:input>
+		<lightning:input name="expensedate" type="date" label="Date" aura:id="expenseform" value="{!v.newExpense.Date__c}"></lightning:input>
+		<lightning:input name="expenseamount" type="number" label="Amount" aura:id="expenseform" value="{!v.newExpense.Amount__c}"></lightning:input>
+		<lightning:input name="expensedescription" label="description" aura:id="expenseform" value="{!v.newExpense.Description__c}"></lightning:input>
+		<lightning:button label="Create Expense" onclick="{!c.clickCreate}"></lightning:button>
+	</lightning:card>
+</aura:component>

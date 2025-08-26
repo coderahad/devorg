@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Genre__c</fullName>
+    <description>Genre of songs of the band</description>
+    <label>Genre</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Pop</fullName>
+                <default>true</default>
+                <label>Pop</label>
+            </value>
+            <value>
+                <fullName>Metal</fullName>
+                <default>false</default>
+                <label>Metal</label>
+            </value>
+            <value>
+                <fullName>Rock</fullName>
+                <default>false</default>
+                <label>Rock</label>
+            </value>
+            <value>
+                <fullName>Hip Hop</fullName>
+                <default>false</default>
+                <label>Hip Hop</label>
+            </value>
+            <value>
+                <fullName>Rap</fullName>
+                <default>false</default>
+                <label>Rap</label>
+            </value>
+            <value>
+                <fullName>Jazz</fullName>
+                <default>false</default>
+                <label>Jazz</label>
+            </value>
+            <value>
+                <fullName>Melody</fullName>
+                <default>false</default>
+                <label>Melody</label>
+            </value>
+            <value>
+                <fullName>Orchestra</fullName>
+                <default>false</default>
+                <label>Orchestra</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

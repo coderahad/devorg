@@ -1,0 +1,24 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global" controller="ExpenseController">
+    <aura:attribute name="expenses" type="Expense__c[]"></aura:attribute>
+    <aura:handler name="init" action="{!c.doInit}" value="{!this}"></aura:handler>
+    <aura:handler name="createExpense" event="c:ExpenseItemEvent" action="{!c.handleCreateExpense}"></aura:handler>
+    <c:auraPubSub aura:id="pubsubModule" onready="{!c.subscribeEvent}"></c:auraPubSub>
+    <lightning:layout class="slds-page-header slds-page-header_object-home">
+        <lightning:layoutItem padding="around-small" size="6">
+            <c:ExpenseForm></c:ExpenseForm>
+        </lightning:layoutItem>
+        <lightning:layoutItem>
+            <!-- <c:ExpensesList expenseslist="{!v.expenses}"></c:ExpensesList> -->
+            <lightning:card title="Expense List">
+                <p class="slds-p-horizontal_small">
+                    <aura:iteration items="{!v.expenses}" var="expense">
+                        <c:ExpenseRecord expenseitem="{!expense}"></c:ExpenseRecord>
+                    </aura:iteration>
+                </p>        
+            </lightning:card>
+        </lightning:layoutItem>
+        <lightning:layoutItem>
+            <c:expenseListLwc expenselist="{!v.expenses}" ondeleteclick="{!c.handeleteclick}"/>
+        </lightning:layoutItem>
+    </lightning:layout>
+</aura:component>
